@@ -1,6 +1,6 @@
 # Hi, I'm Kien Hoang
 
-I live in Hanoi, Vietnam. We're living in a wild era — technology, robotics, and AI are evolving faster than ever. I want to ride that wave and build real solutions to real problems, fast.
+Founder building products that solve everyday problems. Based in Hanoi, Vietnam.
 
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -13,19 +13,21 @@ I live in Hanoi, Vietnam. We're living in a wild era — technology, robotics, a
 
 ---
 
-### Current Project
+### Products
 
-**[wishlyr](https://wishlyr.com)** — A mobile app that helps users stop impulse buying and save money.
+**[Wishlyr](https://wishlyr.com)**: Stop buying things you don't need.
 
-**[subredly](https://subredly.com)** — Find leads on Reddit instantly, without endless scrolling.
+**[Doodle Moments](https://doodlemoments.co)**: A journal you'll actually keep, one doodle a day.
 
-**[vivucode](https://vivucode.vn)** — Curated coupon deals for flights, hotels, and travel in Vietnam.
+**[1 Calorie Piece](https://1caloriepiece.today)**: Count calories with one photo.
+
+**[meettako](https://meettako.com)**: Let your AI agent run your social media.
 
 ---
 
 ### Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://kien-hoang.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://kienhoang.me)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://dub.sh/kienhoang-twitter)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://dub.sh/kienhoang-linkedin)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kienincl@gmail.com)
@@ -35,4 +37,3 @@ I live in Hanoi, Vietnam. We're living in a wild era — technology, robotics, a
 ### What I'm doing
 
 - Exploring how to apply AI in software development
-- Starting my entrepreneurial journey
